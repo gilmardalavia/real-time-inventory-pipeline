@@ -1,0 +1,50 @@
+<svg viewBox="0 0 1040 260" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow3" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#555" />
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1040" height="260" fill="#ffffff"/>
+
+  <g font-size="13" text-anchor="middle">
+    <rect x="10" y="90" width="150" height="60" rx="8" fill="#e8f0fe" stroke="#4285f4"/>
+    <text x="85" y="115">Sistema de</text>
+    <text x="85" y="133">estoque (producer.py)</text>
+
+    <rect x="200" y="90" width="120" height="60" rx="8" fill="#fdecea" stroke="#ea4335"/>
+    <text x="260" y="115">Kafka</text>
+    <text x="260" y="133">movimentacoes_estoque</text>
+
+    <rect x="370" y="90" width="150" height="60" rx="8" fill="#e8f5e9" stroke="#43a047"/>
+    <text x="445" y="112">Spark</text>
+    <text x="445" y="130">Structured</text>
+    <text x="445" y="146">Streaming</text>
+
+    <rect x="560" y="90" width="150" height="60" rx="8" fill="#e6f4ea" stroke="#34a853"/>
+    <text x="635" y="112">PostgreSQL</text>
+    <text x="635" y="130">saldo_atual</text>
+    <text x="635" y="146">movimentacoes</text>
+
+    <rect x="750" y="90" width="130" height="60" rx="8" fill="#fff3e0" stroke="#fb8c00"/>
+    <text x="815" y="115">Alertas</text>
+    <text x="815" y="133">(ruptura/excesso/</text>
+    <text x="815" y="147">anomalia)</text>
+
+    <rect x="920" y="90" width="110" height="60" rx="8" fill="#f3e8fd" stroke="#a142f4"/>
+    <text x="975" y="115">Dashboard</text>
+    <text x="975" y="133">tempo real</text>
+
+    <rect x="10" y="190" width="1010" height="50" rx="8" fill="#f1f3f4" stroke="#5f6368"/>
+    <text x="515" y="212">Alternativa sem Spark para testes locais rápidos: src/consumer_simples.py (mesma lógica, evento a evento)</text>
+    <text x="515" y="228">Kafka UI disponível em http://localhost:8081 para inspecionar o tópico</text>
+  </g>
+
+  <g stroke="#555" stroke-width="1.5" marker-end="url(#arrow3)">
+    <line x1="160" y1="120" x2="198" y2="120"/>
+    <line x1="320" y1="120" x2="368" y2="120"/>
+    <line x1="520" y1="120" x2="558" y2="120"/>
+    <line x1="710" y1="120" x2="748" y2="120"/>
+    <line x1="880" y1="120" x2="918" y2="120"/>
+  </g>
+</svg>
